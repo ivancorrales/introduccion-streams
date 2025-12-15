@@ -57,7 +57,7 @@ public class StringStreamsKata {
      */
     public List<String> paisesQueTerminanEnA() {
     	return paises.stream()
-                .filter(p -> p.endsWith("a"))
+                .filter(pais -> pais.endsWith("a"))
                 .toList();
     }
 
@@ -69,7 +69,10 @@ public class StringStreamsKata {
      * - El resultado debe estar ordenado (A→Z).
      */
     public List<String> paisesQueTerminanEnAOrdenados() {
-        throw new UnsupportedOperationException("TODO");
+        return paises.stream()
+        		.filter(pais -> pais.endsWith("a"))
+        		.sorted()
+        		.toList();
     }
 
     /**
